@@ -231,6 +231,27 @@ body::after {
   box-shadow: inset 1px 1px 0 var(--c-plate-dark), inset -1px -1px 0 var(--c-plate-0);
   padding-top: 2px;
 }
+.ui-menu-btn--lit {
+  background:
+    var(--dither-light),
+    linear-gradient(var(--c-lit-hi) 0 2px, var(--c-lit-1) 2px 10px, var(--c-lit) 10px 24px,
+      var(--c-lit-2) 24px 34px, var(--c-lit-lo) 34px);
+  color: var(--c-text-dark);
+}
+.ui-menu-btn--lit small {
+  color: var(--c-text-dark);
+}
+.ui-menu-btn--lit:hover {
+  background:
+    var(--dither-light),
+    linear-gradient(var(--c-plate-hi) 0 2px, var(--c-lit-hi) 2px 10px, var(--c-lit-1) 10px 24px,
+      var(--c-lit) 24px 34px, var(--c-lit-2) 34px);
+}
+.ui-menu-btn--lit:active {
+  background:
+    var(--dither),
+    linear-gradient(var(--c-lit-lo) 0 3px, var(--c-lit-2) 3px 14px, var(--c-lit) 14px);
+}
 .ui-menu-btn:hover > .ui-icon {
   animation: hop 0.2s steps(1, end);
 }
