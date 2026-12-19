@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linejoin="round">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5262"/><stop offset=".5" stop-color="#1c2028"/><stop offset="1" stop-color="#08090e"/></linearGradient></defs>
+  <rect x="3" y="3" width="26" height="26" rx="6.500" fill="url(#g)" stroke="#0c0e14" stroke-width="1.500"/>
+  <path d="M5 11V9.500C5 6.500 6.500 5 9.500 5H22" stroke="#9aa4b8" stroke-width="1.200" fill="none"/>
+  <g transform="translate(16.500 16.500)">
+    <path d="M-1-10h3.400c.3 2.700 2.200 4.700 5 5v3.400c-1.900 0-3.500-.6-5-1.700v7.300a5.700 5.700 0 1 1-5.700-5.700c.4 0 .7 0 1 .1v3.500a2.300 2.300 0 1 0 1.300 2.100z" fill="#24e0e8" transform="translate(-1.300 -1)"/>
+    <path d="M-1-10h3.400c.3 2.700 2.200 4.700 5 5v3.400c-1.900 0-3.500-.6-5-1.700v7.300a5.700 5.700 0 1 1-5.700-5.700c.4 0 .7 0 1 .1v3.500a2.300 2.300 0 1 0 1.300 2.100z" fill="#ff2c5c" transform="translate(.9 .9)"/>
+    <path d="M-1-10h3.400c.3 2.700 2.200 4.700 5 5v3.400c-1.900 0-3.500-.6-5-1.700v7.300a5.700 5.700 0 1 1-5.700-5.700c.4 0 .7 0 1 .1v3.500a2.300 2.300 0 1 0 1.300 2.100z" fill="#f4f6fa"/>
+  </g>
+</svg>

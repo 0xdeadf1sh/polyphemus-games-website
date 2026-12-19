@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Islets of Langerhans | Polyphemus Games</title>
+<meta name="description" content="A city builder where you build pancreatic islets to keep one simulated host's blood glucose in range.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://polyphemus.games/">
+<meta property="og:title" content="Islets of Langerhans">
+<meta property="og:description" content="A city builder where you build pancreatic islets to keep one simulated host's blood glucose in range.">
+<meta property="og:image" content="https://polyphemus.games/assets/shots/title.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@p0lygames">
+<meta name="theme-color" content="#0a0f17">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/emblem-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/emblem-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/emblem-48.png">
+<link rel="preload" href="assets/fonts/IsletPixel-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/IsletPixel-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+<header class="hero">
+  <p class="hero__by">Made by <a class="ui-link" href="https://x.com/0xdeadf1sh" target="_blank" rel="noopener">0xdeadf1sh</a></p>
+  <h1 class="hero__logo"><img data-bake="logo" data-w="268" data-h="133" src="assets/logo-20.png" width="268" height="133" alt="Islets of Langerhans"></h1>
+  <p class="hero__tag">A city builder for one pancreas.</p>
+
+  <nav class="ui-panel menu" aria-label="Main menu">
+    <a class="ui-menu-btn" href="https://x.com/p0lygames" target="_blank" rel="noopener" data-key="x">
+      <img class="ui-icon" data-icon="web-x" src="assets/icons/web-x-64.png" alt="">
+      <span>X<small>@p0lygames</small></span>
+      <kbd class="ui-kbd">X</kbd>
+    </a>
+    <a class="ui-menu-btn" href="https://www.instagram.com/p0lygames/" target="_blank" rel="noopener" data-key="i">
+      <img class="ui-icon" data-icon="web-instagram" src="assets/icons/web-instagram-64.png" alt="">
+      <span>Instagram<small>@p0lygames</small></span>
+      <kbd class="ui-kbd">I</kbd>
+    </a>
+    <a class="ui-menu-btn" href="https://www.tiktok.com/@polyphemus.games" target="_blank" rel="noopener" data-key="t">
+      <img class="ui-icon" data-icon="web-tiktok" src="assets/icons/web-tiktok-64.png" alt="">
+      <span>TikTok<small>@polyphemus.games</small></span>
+      <kbd class="ui-kbd">T</kbd>
+    </a>
+    <a class="ui-menu-btn" href="https://www.youtube.com/@PolyphemusGames" target="_blank" rel="noopener" data-key="y">
+      <img class="ui-icon" data-icon="web-youtube" src="assets/icons/web-youtube-64.png" alt="">
+      <span>YouTube<small>@PolyphemusGames</small></span>
+      <kbd class="ui-kbd">Y</kbd>
+    </a>
+    <a class="ui-menu-btn" href="https://github.com/0xdeadf1sh/polyphemus-sim" target="_blank" rel="noopener" data-key="s">
+      <img class="ui-icon" data-icon="web-simulator" src="assets/icons/web-simulator-64.png" alt="">
+      <span>The simulator<small>polyphemus-sim on GitHub</small></span>
+      <kbd class="ui-kbd">S</kbd>
+    </a>
+    <a class="ui-menu-btn" href="https://github.com/0xdeadf1sh/polyphemus-ai" target="_blank" rel="noopener" data-key="m">
+      <img class="ui-icon" data-icon="web-models" src="assets/icons/web-models-64.png" alt="">
+      <span>The AI models<small>polyphemus-ai on GitHub</small></span>
+      <kbd class="ui-kbd">M</kbd>
+    </a>
+  </nav>
+</header>
+
+<main class="content">
+  <section class="ui-window" aria-labelledby="about-h">
+    <h2 class="ui-window__head" id="about-h">About the game</h2>
+    <div class="ui-window__body">
+      <p class="lead">Build pancreatic islets that keep one simulated host's blood glucose in range. Zone the cells, run the blood vessels, balance the budget, and answer to advisors who have opinions about your plumbing.</p>
+      <p class="lead">Real biological mechanisms, made-up numbers. The host never dies. Your budget can.</p>
+      <ul class="features">
+        <li><img class="ui-icon" data-icon="zone-beta" src="assets/icons/zone-beta-64.png" alt=""><div><b>Zone the cells</b>Beta, alpha and delta zones at low, medium and high density. Cells grow in where supply allows.</div></li>
+        <li><img class="ui-icon" data-icon="vessel" src="assets/icons/vessel-64.png" alt=""><div><b>Run the blood</b>Vessels underground, on the ground and raised over each other. Flow is solved from pressure. You never pick a direction.</div></li>
+        <li><img class="ui-icon" data-icon="host-event-meal" src="assets/icons/host-event-meal-64.png" alt=""><div><b>One host, fully simulated</b>The host's body runs the UVA/Padova model. It eats, sleeps and exercises on its own schedule, not yours.</div></li>
+        <li><img class="ui-icon" data-icon="disaster-virus" src="assets/icons/disaster-virus-64.png" alt=""><div><b>Disasters</b>Viruses, clots, autoimmune attacks and tumours strike now and then. You can also start them yourself.</div></li>
+        <li><img class="ui-icon" data-icon="advisors" src="assets/icons/advisors-64.png" alt=""><div><b>Advisors</b>Four moods, from calm to panicking. The panicking ones open in the middle of the screen.</div></li>
+        <li><img class="ui-icon" data-icon="region" src="assets/icons/region-64.png" alt=""><div><b>Campaign and sandbox</b>Unlocks and a budget that can go bankrupt, or everything unlocked with growth factor to spare.</div></li>
+        <li><img class="ui-icon" data-icon="encyclopedia" src="assets/icons/encyclopedia-64.png" alt=""><div><b>Tutorial and scenarios</b>Short lessons to learn the trade, then scenarios to win.</div></li>
+        <li><img class="ui-icon" data-icon="mods" src="assets/icons/mods-64.png" alt=""><div><b>Mods</b>The base game is a mod. Data, sprites, text, sounds and Lua scripts can all be replaced.</div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ui-window shots" aria-labelledby="shots-h">
+    <h2 class="ui-window__head" id="shots-h">Screenshots</h2>
+    <div class="ui-window__body">
+      <div class="shots__view ui-inset">
+        <a class="shots__shot" href="assets/shots/islet.png" target="_blank" rel="noopener" data-caption="Islet view, the blood glucose graph open"><img src="assets/shots/islet.png" width="1024" height="576" alt="An islet with rows of zoned cells between an artery and a vein, with the blood glucose graph open"></a>
+        <a class="shots__shot" href="assets/shots/close.png" target="_blank" rel="noopener" data-caption="Beta cells grown in on their lots, beside the artery" hidden><img src="assets/shots/close.png" width="1024" height="576" loading="lazy" alt="A close view of beta cells grown in on their lots beside the artery"></a>
+        <a class="shots__shot" href="assets/shots/title.png" target="_blank" rel="noopener" data-caption="The title screen" hidden><img src="assets/shots/title.png" width="1024" height="576" loading="lazy" alt="The title screen"></a>
+      </div>
+      <div class="shots__pager">
+        <button class="ui-btn ui-btn--icon" type="button" data-step="-1" aria-label="Previous screenshot">&lt;</button>
+        <span class="ui-well shots__count" aria-live="polite">Page 1 of 3</span>
+        <button class="ui-btn ui-btn--icon" type="button" data-step="1" aria-label="Next screenshot">&gt;</button>
+      </div>
+      <p class="shots__caption">Islet view, the blood glucose graph open</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="foot__studio" href="https://polyphemus.games/"><img data-bake="eye" data-w="40" data-h="22" src="assets/eye-20.png" width="40" height="22" alt="">Polyphemus Games</a>
+  <span class="foot__copy">(c) 2026 Polyphemus Games</span>
+  <span class="ui-well foot__well">IN DEVELOPMENT</span>
+</footer>
+
+</div>
+</body>
+</html>
