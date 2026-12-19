@@ -15,8 +15,7 @@ import pixel  # noqa: E402
 UI = GAME / 'shell' / 'src' / 'ui'
 OUT = SITE / 'assets'
 
-GAME_ICONS = ['web-x', 'web-instagram', 'web-simulator', 'web-models', 'zone-beta', 'vessel',
-              'host-event-meal', 'disaster-virus', 'advisors', 'mods', 'region', 'encyclopedia']
+GAME_ICONS = ['web-x', 'web-instagram', 'web-simulator', 'web-models']
 SITE_ICONS = ['web-tiktok', 'web-youtube']
 # Icons are 32 design px, drawn at every page step (see main.js).
 SIZES = [32, 48, 64, 80, 96, 128, 160, 192]

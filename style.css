@@ -146,8 +146,8 @@ body::after {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  flex: 1;
   width: 100%;
-  min-height: var(--vh, 100vh);
   padding: 12px 12px 24px;
 }
 .hero__by {
@@ -178,33 +178,6 @@ body::after {
     linear-gradient(var(--c-panel-hi) 0 10px, var(--c-panel-mid) 10px 30%, var(--c-panel) 30% 70%,
       var(--c-panel-lo) 70%);
   box-shadow: var(--bevel), var(--frame), var(--drop);
-}
-.ui-window {
-  width: 100%;
-  background:
-    var(--dither),
-    linear-gradient(var(--c-panel-hi) 0 10px, var(--c-panel-mid) 10px 30%, var(--c-panel) 30% 70%,
-      var(--c-panel-lo) 70%);
-  box-shadow: var(--bevel), var(--frame), var(--drop);
-}
-.ui-window__head {
-  margin: 0;
-  height: 18px;
-  padding: 0 6px;
-  background:
-    var(--dither),
-    linear-gradient(var(--c-bar-2) 0 2px, var(--c-bar-3) 2px 8px, var(--c-bar-4) 8px 13px, var(--c-bar-5) 13px);
-  border-bottom: 1px solid var(--c-frame);
-  box-shadow: inset 0 1px 0 var(--c-metal);
-  font: 700 12px / 18px var(--font-ui);
-  color: #fff;
-}
-.ui-window__body {
-  padding: 12px;
-}
-.ui-inset {
-  background: var(--c-list);
-  box-shadow: var(--bevel-in);
 }
 
 /* Main menu: the title's plate buttons */
@@ -304,114 +277,6 @@ body::after {
   color: var(--c-lcd);
   font: 400 12px / 14px var(--font-ui);
   text-shadow: none;
-}
-
-.ui-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 20px;
-  padding: 0 8px;
-  border: 1px solid var(--c-frame);
-  background:
-    var(--dither-light),
-    linear-gradient(var(--c-plate-hi) 0 2px, var(--c-plate-1) 2px 8px, var(--c-plate-2) 8px 13px,
-      var(--c-plate-3) 13px);
-  box-shadow: inset 1px 1px 0 var(--c-plate-hi), inset -1px -1px 0 var(--c-plate-edge);
-  color: var(--c-plate-text);
-  font: 700 12px / 1 var(--font-ui);
-  text-shadow: none;
-}
-.ui-btn:hover {
-  background:
-    var(--dither-light),
-    linear-gradient(var(--c-plate-hi) 0 4px, var(--c-plate-0) 4px 10px, var(--c-plate-2) 10px);
-}
-.ui-btn:active {
-  background:
-    var(--dither),
-    linear-gradient(var(--c-plate-4) 0 3px, var(--c-plate-3) 3px 10px, var(--c-plate-2) 10px);
-  box-shadow: inset 1px 1px 0 var(--c-plate-dark), inset -1px -1px 0 var(--c-plate-0);
-  padding-top: 2px;
-}
-.ui-btn--icon {
-  width: 20px;
-  padding: 0;
-}
-
-/* Content below the title */
-.content {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-  width: 100%;
-  max-width: 720px;
-  padding: 0 12px 24px;
-}
-.lead {
-  margin-bottom: 8px;
-  font-size: 12px;
-  line-height: 16px;
-  color: var(--c-text);
-}
-.features {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 6px;
-  margin: 12px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.features li {
-  display: flex;
-  gap: 8px;
-  align-items: flex-start;
-  padding: 6px;
-  background: var(--c-list);
-  box-shadow: var(--bevel-in);
-  color: var(--c-text-2);
-  line-height: 14px;
-}
-.features b {
-  display: block;
-  margin-bottom: 2px;
-  color: var(--c-text);
-}
-
-.shots__view {
-  position: relative;
-  height: var(--shot-h, 360px);
-  overflow: hidden;
-}
-.shots__shot {
-  position: absolute;
-  inset: 1px;
-  display: flex;
-  justify-content: center;
-}
-.shots__shot[hidden] {
-  display: none;
-}
-.shots__shot img {
-  flex: none;
-  width: var(--shot-w, 640px);
-  height: var(--shot-h, 360px);
-}
-.shots__pager {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 4px;
-  margin-top: 8px;
-}
-.shots__count {
-  min-width: 80px;
-  justify-content: center;
-}
-.shots__caption {
-  margin-top: 6px;
-  text-align: center;
-  color: var(--c-text-2);
 }
 
 /* Footer: the title's own foot */

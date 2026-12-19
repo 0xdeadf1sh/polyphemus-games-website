@@ -36,7 +36,7 @@ function apply() {
   const zoom = s / dpr;
   root.style.setProperty('--vh', `${innerHeight / zoom}px`);
   root.style.setProperty('--step', String(s));
-  if (s === step) return fitShots();
+  if (s === step) return;
   step = s;
   page.style.zoom = String(zoom);
   root.dataset.face = FACE15.has(s) ? '15' : '10';
@@ -47,35 +47,6 @@ function apply() {
     const b = bakeFor(BAKES[img.dataset.bake], s);
     img.src = `assets/${img.dataset.bake}-${String(b * 10).replace('.', '')}.png`;
   }
-  fitShots();
-}
-
-// Screenshots show one image pixel per screen pixel, or a whole fraction of it, cropped to fit.
-const view = document.querySelector('.shots__view');
-const SHOT_W = 1024;
-const SHOT_H = 576;
-function fitShots() {
-  if (!view) return;
-  const room = view.clientWidth;
-  if (!room) return;
-  let k = 1;
-  while (SHOT_W / (step * k) > room * 1.25) k++;
-  view.style.setProperty('--shot-w', `${SHOT_W / (step * k)}px`);
-  view.style.setProperty('--shot-h', `${SHOT_H / (step * k)}px`);
-}
-
-const shots = [...document.querySelectorAll('.shots__shot')];
-const count = document.querySelector('.shots__count');
-const caption = document.querySelector('.shots__caption');
-let at = 0;
-function show(i) {
-  at = (i + shots.length) % shots.length;
-  shots.forEach((a, j) => (a.hidden = j !== at));
-  count.textContent = `Page ${at + 1} of ${shots.length}`;
-  caption.textContent = shots[at].dataset.caption;
-}
-for (const b of document.querySelectorAll('.shots__pager [data-step]')) {
-  b.addEventListener('click', () => show(at + Number(b.dataset.step)));
 }
 
 const keys = new Map([...document.querySelectorAll('.menu [data-key]')].map((a) => [a.dataset.key, a]));
