@@ -59,6 +59,12 @@ addEventListener('keydown', (e) => {
   window.open(a.href, '_blank', 'noopener');
 });
 
+// The game's title shows the base mod's version and the day it is played.
+const well = document.querySelector('.foot__well');
+const d = new Date();
+const p = (n) => String(n).padStart(2, '0');
+well.textContent = `BUILD ${well.dataset.version} | ${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+
 addEventListener('resize', apply);
 matchMedia(`(resolution: ${devicePixelRatio}dppx)`).addEventListener?.('change', apply);
 apply();
