@@ -252,6 +252,58 @@ body::after {
     var(--dither),
     linear-gradient(var(--c-lit-lo) 0 3px, var(--c-lit-2) 3px 14px, var(--c-lit) 14px);
 }
+/* Discord: the plate in Discord's blurple, with a glint now and then */
+.ui-menu-btn--discord {
+  position: relative;
+  overflow: hidden;
+  background:
+    var(--dither-light),
+    linear-gradient(#c8ccff 0 2px, #8c96ff 2px 10px, #5865f2 10px 24px, #4752c4 24px 34px, #2c3490 34px);
+  box-shadow: inset 1px 1px 0 #c8ccff, inset -1px -1px 0 #1e2470, 3px 3px 0 var(--c-drop);
+}
+.ui-menu-btn--discord:hover {
+  background:
+    var(--dither-light),
+    linear-gradient(#e8eaff 0 2px, #b4bcff 2px 10px, #7a86ff 10px 24px, #5865f2 24px 34px, #3a44b0 34px);
+}
+.ui-menu-btn--discord:active {
+  background:
+    var(--dither),
+    linear-gradient(#2c3490 0 3px, #4752c4 3px 14px, #5865f2 14px);
+  box-shadow: inset 1px 1px 0 #1e2470, inset -1px -1px 0 #8c96ff;
+}
+.ui-menu-btn--discord,
+.ui-menu-btn--discord small,
+.ui-menu-btn--discord:hover,
+.ui-menu-btn--discord:hover small {
+  color: #fff;
+  text-shadow: 1px 1px 0 #1e2470;
+}
+.ui-menu-btn--discord > * {
+  position: relative;
+  z-index: 1;
+}
+.ui-menu-btn--discord::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  left: -8px;
+  width: 6px;
+  background:
+    linear-gradient(#e8eaff, #e8eaff) 0 0 / 2px 100% no-repeat,
+    conic-gradient(#fff 25%, transparent 0 50%, #fff 0 75%, transparent 0) 0 0 / 2px 2px;
+  pointer-events: none;
+  visibility: hidden;
+  animation: plate-glint 4.5s infinite;
+  animation-timing-function: steps(10, end);
+}
+@keyframes plate-glint {
+  0% { left: -8px; visibility: visible; }
+  14% { left: 100%; visibility: hidden; }
+  100% { left: 100%; visibility: hidden; }
+}
 .ui-menu-btn:hover > .ui-icon {
   animation: hop 0.2s steps(1, end);
 }
