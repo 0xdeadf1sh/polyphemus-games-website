@@ -115,7 +115,7 @@ p {
   margin: 0;
 }
 
-/* The page sits on the title scene at night, under the game's dot screen. */
+/* The page sits on an islet at night, with bare ground behind the menu. */
 .page {
   position: relative;
   min-height: var(--vh, 100vh);
@@ -124,20 +124,17 @@ p {
   align-items: center;
   overflow-x: clip;
 }
-body::before,
-body::after {
+body::before {
   content: '';
   position: fixed;
   inset: 0;
   z-index: -1;
+  background: #17161c url('assets/islet-night.jpg') center / cover no-repeat;
 }
-body::before {
-  background: #1d1934 url('assets/title-night.png') center / cover no-repeat;
-  image-rendering: pixelated;
-}
-body::after {
-  background: var(--dither), rgb(8 10 22 / 0.35);
-  opacity: 0.55;
+@media (max-width: 720px) {
+  body::before {
+    background-position-x: 12%;
+  }
 }
 
 /* Title */

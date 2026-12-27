@@ -23,7 +23,7 @@ SIZES = [32, 48, 64, 80, 96, 128, 160, 192]
 COPY = {
     'art/logo-10.png': 'logo-10.png', 'art/logo-15.png': 'logo-15.png',
     'art/logo-20.png': 'logo-20.png', 'art/logo-30.png': 'logo-30.png',
-    'art/logo-40.png': 'logo-40.png', 'art/title-night.png': 'title-night.png',
+    'art/logo-40.png': 'logo-40.png',
     'art/polyphemus-eye-10.png': 'eye-10.png', 'art/polyphemus-eye-15.png': 'eye-15.png',
     'art/polyphemus-eye-20.png': 'eye-20.png', 'art/emblem-16.png': 'emblem-16.png',
     'art/emblem-32.png': 'emblem-32.png', 'art/emblem-48.png': 'emblem-48.png',

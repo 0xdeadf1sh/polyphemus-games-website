@@ -45,7 +45,7 @@ function apply() {
   }
   for (const img of document.querySelectorAll('img[data-bake]')) {
     const b = bakeFor(BAKES[img.dataset.bake], s);
-    img.src = `assets/${img.dataset.bake}-${String(b * 10).replace('.', '')}.png`;
+    img.src = `assets/${img.dataset.bake}-${String(b * 10).replace('.', '')}.png?v=2`;
   }
 }
 
