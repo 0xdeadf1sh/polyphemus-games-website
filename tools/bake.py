@@ -16,7 +16,7 @@ UI = GAME / 'shell' / 'src' / 'ui'
 OUT = SITE / 'assets'
 
 GAME_ICONS = ['speed-1', 'web-discord', 'web-x', 'web-instagram', 'web-simulator', 'web-models']
-SITE_ICONS = ['web-tiktok', 'web-youtube']
+SITE_ICONS = ['download', 'web-tiktok', 'web-youtube']
 # Icons are 32 design px, drawn at every page step (see main.js).
 SIZES = [32, 48, 64, 80, 96, 128, 160, 192]
 

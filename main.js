@@ -8,7 +8,7 @@ const ICON = 32;
 const WIDE = 720;
 const NARROW = 320;
 // The title and the whole main menu fit one screen.
-const TALL = 500;
+const TALL = 624;
 
 const root = document.documentElement;
 const page = document.querySelector('.page');
